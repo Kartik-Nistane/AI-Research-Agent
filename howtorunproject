@@ -1,0 +1,9 @@
+uv sync
+uv sync --active
+
+# Start the full stack together
+uv run python run_app.py
+
+# Or start each service separately
+uv run python -m research_agent.server
+uv run streamlit run app.py
