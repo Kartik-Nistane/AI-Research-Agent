@@ -9,7 +9,6 @@ from .nodes import (
     end_node,
 )
 
-
 def build_research_graph():
     """Builds and compiles the research graph."""
 
